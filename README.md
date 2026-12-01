@@ -8,9 +8,9 @@ Eigenständiges Projekt, parallel zur Hamburger Fassung (Repository `tb-zentrum-
 
 | Datei | Inhalt | Version | Stand |
 |---|---|---|---|
-| `index.html` | Auswahlseite | 1.11 | 01.12.2026 |
-| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.11 | 01.12.2026 |
-| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.11 | 01.12.2026 |
+| `index.html` | Auswahlseite | 1.12 | 01.12.2026 |
+| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.12 | 01.12.2026 |
+| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.12 | 01.12.2026 |
 
 Fachliche Arbeitsversionen, keine automatisierte Diagnose, keine rechtsverbindliche Freigabe. Änderungsverlauf jeweils in der Seite.
 
@@ -21,6 +21,10 @@ Die Seiten enthalten eine eingebettete Tabelle und den Knopf „Daten aktualisie
 ## Veröffentlichung
 
 GitHub Pages: Branch `main`, Ordner `/` (Root). Lokal genügt das Öffnen von `index.html` im Browser.
+
+## Impressum und Datenquellen
+
+Jede Seite hat in der Fußzeile den Knopf „Impressum und Datenquellen“ (Verantwortlicher, Grundlage S3-Leitlinie TB-Risk AWMF 020-029, Herkunft der Inzidenz- und MDR/RR-Daten aus der WHO-Datenbank, Datenschutzhinweis). Bei neuem Schätzjahr der WHO den Text im Dialog (Abschnitt „Herkunft der Inzidenzdaten“) in allen drei Seiten anpassen.
 
 ## Versionspflege
 
