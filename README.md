@@ -9,7 +9,7 @@ Eigenständiges Projekt, parallel zur Hamburger Fassung (Repository `tb-zentrum-
 | Datei | Inhalt | Version | Stand |
 |---|---|---|---|
 | `index.html` | Auswahlseite | 1.12 | 01.12.2026 |
-| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.23 | 07.12.2026 |
+| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.24 | 08.12.2026 |
 | `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.19 | 03.12.2026 |
 
 Fachliche Arbeitsversionen, keine automatisierte Diagnose, keine rechtsverbindliche Freigabe. Änderungsverlauf jeweils in der Seite.
