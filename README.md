@@ -8,9 +8,9 @@ Eigenständiges Projekt, parallel zur Hamburger Fassung (Repository `tb-zentrum-
 
 | Datei | Inhalt | Version | Stand |
 |---|---|---|---|
-| `index.html` | Auswahlseite | 1.17 | 16.12.2026 |
-| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.33 | 16.12.2026 |
-| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.24 | 16.12.2026 |
+| `index.html` | Auswahlseite | 1.18 | 16.12.2026 |
+| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.34 | 16.12.2026 |
+| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.25 | 16.12.2026 |
 
 Fachliche Arbeitsversionen, keine automatisierte Diagnose, keine rechtsverbindliche Freigabe. Änderungsverlauf jeweils in der Seite.
 
@@ -33,3 +33,7 @@ Jede Seite hat in der Fußzeile den Knopf „Impressum und Datenquellen“ (Vera
 ## Versionspflege
 
 Bei jeder Änderung die Versionsnummer anheben, den Änderungsverlauf in der Seite ergänzen und die Tabelle oben sowie die Versionsangaben in `index.html` anpassen.
+
+## Handreichungen
+
+Die Handreichungen zur präventiven Therapie (neutrale Fassung ohne Angaben zu einem bestimmten Gesundheitsamt) liegen als PDF in `handreichungen/` (Erwachsene und Kinder, Version 1.1, Stand 16.12.2026). Bei einer neuen Fassung die Datei unter gleichem Namen ersetzen und Version/Stand in `index.html`, `ifsg36.html` und `praxis.html` anpassen.
