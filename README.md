@@ -8,9 +8,9 @@ Eigenständiges Projekt, parallel zur Hamburger Fassung (Repository `tb-zentrum-
 
 | Datei | Inhalt | Version | Stand |
 |---|---|---|---|
-| `index.html` | Auswahlseite | 1.25 | 19.12.2026 |
-| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.41 | 19.12.2026 |
-| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.32 | 19.12.2026 |
+| `index.html` | Auswahlseite | 1.26 | 20.12.2026 |
+| `ifsg36.html` | Untersuchung nach § 36 IfSG mit Wahl der Personengruppe (allgemein, Aufnahme-/Ankunftseinrichtung, UMA) | 1.42 | 20.12.2026 |
+| `praxis.html` | Freiwilliges Screening ohne Indikation nach § 36 IfSG (Haus-, Betriebs- und weitere Ärzt(inn)en) | 1.33 | 20.12.2026 |
 
 Fachliche Arbeitsversionen, keine automatisierte Diagnose, keine rechtsverbindliche Freigabe. Änderungsverlauf jeweils in der Seite.
 
@@ -24,7 +24,7 @@ Zusätzlich zu den WHO-Werten ist die TB-Inzidenz nach Staatsangehörigkeit 2020
 
 ## Ergebnis als PDF
 
-Unter dem Ergebnis jeder Entscheidungshilfe (`ifsg36.html`, `praxis.html`) erzeugt der Knopf „Ergebnis als PDF speichern“ im Browser ein PDF in neutraler Gestaltung (Farben der Seite, kein Logo) (Skript `pdfmodul` am Ende der Seite, ohne externe Bibliothek, ohne Übertragung): Kopf mit Version, Angaben der Abfrage, Länderdaten-Hinweise, Ergebnis (rechtlicher Rahmen bzw. Rahmen der Empfehlung, Ablauf mit Zuständigkeiten, nächster Schritt, Zusatzhinweis) und Fußzeile mit Seitenzahl. Name, Vorname und Geburtsdatum sind im PDF ausfüllbare Felder (Acrobat, Vorschau, Browser-Viewer) und als Kästchen zum handschriftlichen Eintragen gedruckt; die Abfrage selbst erfasst keine personenbezogenen Daten. Der Knopf ist erst nach Eingabe des Alters aktiv. Bei unvollständiger Abfrage trägt das PDF einen Hinweis. Das Prozessschema ist nicht enthalten. Der Baustein liest Angaben und Ergebnis aus der Seite (`#f`, `#out`) und ist in beiden Seiten und in der Hamburger Fassung (`screening-hamburg`) identisch; bei Änderungen am Aufbau des Ergebnisses (`.result`, `ul.steps`) das PDF mitprüfen. Einfügen in eine Seite: Knopf-Leiste `#pdfbar` unter `#out`, Skript `pdfmodul` vor `</html>`.
+Unter dem Ergebnis jeder Entscheidungshilfe (`ifsg36.html`, `praxis.html`) erzeugt der Knopf „Ergebnis als PDF speichern“ im Browser ein PDF in neutraler Gestaltung (Farben der Seite, kein Logo) (Skript `pdfmodul` am Ende der Seite, ohne externe Bibliothek, ohne Übertragung): Kopf mit Version, Angaben der Abfrage, Länderdaten-Hinweise, Ergebnis (rechtlicher Rahmen bzw. Rahmen der Empfehlung, Ablauf mit Zuständigkeiten, nächster Schritt, Zusatzhinweis) und Fußzeile mit Seitenzahl. Name, Vorname und Geburtsdatum sind im PDF ausfüllbare Felder (Acrobat, Vorschau, Browser-Viewer) und als Kästchen zum handschriftlichen Eintragen gedruckt; die Abfrage selbst erfasst keine personenbezogenen Daten. Der Knopf ist erst nach Eingabe des Alters aktiv. Bei unvollständiger Abfrage trägt das PDF einen Hinweis. Das Prozessschema ist nicht enthalten. Das Drucken der gesamten Seite (Knopf „Drucken / PDF“, Druckansicht mit Prozessschema) ist entfallen; gedruckt wird das Ergebnis-PDF. Der Baustein liest Angaben und Ergebnis aus der Seite (`#f`, `#out`) und ist in beiden Seiten und in der Hamburger Fassung (`screening-hamburg`) identisch; bei Änderungen am Aufbau des Ergebnisses (`.result`, `ul.steps`) das PDF mitprüfen. Einfügen in eine Seite: Knopf-Leiste `#pdfbar` unter `#out`, Skript `pdfmodul` vor `</html>`.
 
 ## Veröffentlichung
 
