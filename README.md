@@ -41,3 +41,13 @@ Bei jeder Änderung die Versionsnummer anheben, den Änderungsverlauf in der Sei
 ## Handreichungen
 
 Die Handreichungen zur präventiven Therapie (neutrale Fassung ohne Angaben zu einem bestimmten Gesundheitsamt) liegen als PDF in `handreichungen/` (Erwachsene und Kinder, Version 1.5, Stand 18.12.2026). Bei einer neuen Fassung die Datei unter gleichem Namen ersetzen und Version/Stand in `index.html` sowie in `hrBox` in `ifsg36.html` und `praxis.html` anpassen.
+
+## Fragebogen (`bogen/`)
+
+Patientenfragebogen für neu zugewanderte Personen in neutraler Gestaltung (kein Logo, kein Standortbezug; Deutsch, einfache Sprache, Ja/Nein/Ich weiß nicht). Die Fragen sind nummeriert (1.1 bis 4.4), damit sie nach der Übersetzung für die Auswertung identifizierbar bleiben. Teil 4 ist nur beim freiwilligen Screening ohne Indikation nach § 36 IfSG auszufüllen. Grundlage: S3-Leitlinie TB-Risk (AWMF 020-029) und die Entscheidungshilfen in diesem Repository.
+
+| Datei | Inhalt | Version | Stand |
+|---|---|---|---|
+| `bogen/Fragebogen_Tuberkulose-Untersuchung_Deutsch_neutral.docx` / `.pdf` | Patientenfragebogen, neutrale Fassung | 1.4 | 21.12.2026 |
+
+Der Arzt oder die Ärztin kann den Fragebogen mit der Person durchgehen und danach die Entscheidungshilfe (`ifsg36.html` bzw. `praxis.html`) ausfüllen. Für Übersetzungen die Nummerierung unverändert lassen.
